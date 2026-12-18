@@ -1,0 +1,7 @@
+cryptography>=41
+beautifulsoup4==4.15.0
+edge-tts==7.4.2
+openpyxl==3.1.5
+pypdf==7.4.1
+python-docx==1.2.0
+soupsieve==2.9.2
